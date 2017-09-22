@@ -46,7 +46,7 @@ e.	Store and/or transmit the captured response data contained inside the origina
 
 Profile Status: Trial Implementation
 
-Documents: IHE QRPH Suppl SDC Rev2.1 TI 2016-10-05
+Documents: [IHE QRPH Suppl SDC Rev2.1 TI 2016-10-05](https://ihe.net/uploadedFiles/Documents/QRPH/IHE_QRPH_Suppl_SDC.pdf)
 
 ## Underlying Standards:
 HL7
