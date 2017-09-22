@@ -2,9 +2,9 @@
 The Structured Data Capture (SDC) Profile provides an infrastructure for capturing, exchanging and using patient data within electronic health record (EHR) systems for clinical research, adverse event reporting and public health reporting. The utility of EHR data for supplemental purposes has been limited due to a lack of uniformity in the terminology and definitions of data elements across EHRs. This limitation is compounded by the fact that in a typical clinician workflow patient information is often recorded in an unstructured free-text format well after the episodes of care.
 The SDC Profile provides specifications to enable an EHR system, or other application, to retrieve a structured data capture form and submit data from a completed form. The SDC Profile utilizes transactions from the IHE ITI Retrieve Form for Data Capture (RFD) Profile and an ISO/IEC 19763-13 based form definition, for requesting and receiving forms, and submitting data captured in forms in a standardized and structured format.
 Following is a visual conceptualization of the SDC workflow.
-![](http://wiki.ihe.net/images/f/ff/SDC_Workflow.jpg)
+![SDC Workflow](http://wiki.ihe.net/images/f/ff/SDC_Workflow.jpg)
 
-#Benefits
+# Benefits
 
 Health care providers and others use various sources and methods to capture and synthesize patient-level data, EHRs have been recognized as the data source with the highest potential to provide timely and relevant data in a form that is quickly usable for quality and safety improvement, population health, and research (sometimes labeled "secondary" use or "reuse"). EHR data obtained during episodes of care will become increasingly valuable to healthcare organizations striving to leverage electronic information to drive efficiency and quality. Of particular interest are efforts to leverage clinical data captured during episodes of care and link the clinical data to supplemental data collected for other purposes including: 1) clinical research, 2) patient-safety event reporting, 3) public health reporting, and 4) determination of coverage. Once captured, aggregated and analyzed, these combined data can be used to identify trends, predict outcomes and influence patient care, drug development and therapy choices. Linking EHR data with other data in a uniform and structured way could accelerate quality and safety improvement, population health and research.
 The SDC profile is a standard for exchanging structured data, whether it is used for a clinical trial, determination of coverage, or to report on a patient safety event, which can be collected in a timely manner, then readily compared and aggregated improving the overall quality, value and utility of these data. The identification and harmonization of standards for structured data capture within EHRs will not only help achieve this vision, but they will also help to:
@@ -30,7 +30,7 @@ Departmental information systems may find SDC an effective format to provide dat
 Web application developers may find the standardized data capture within SDC to provide a clear direction for integration with a variety of data sources
 
 ## Actors & Transactions:
-![](http://wiki.ihe.net/index.php/File:SDCActors.jpg)
+![SDC Actors](http://wiki.ihe.net/index.php/File:SDCActors.jpg)
 ### SDC Actors
 There are four primary actors in the SDC ecosystem, each of which performs different interdependent functions:
 1. Form Manager (FM) store the structured forms/templates in a repository and transmits the form/template immediately in response to a request from Form Filler (FF). When supported, the FM can pre-populate the data from the C-CDA document received from the Form Filler and respond with partially-filled form/template rather than an empty one.
